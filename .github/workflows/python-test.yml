@@ -11,8 +11,15 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest, macos-latest, ubuntu-latest]
-        version: ['3.10', '3.12', '3.x']
+        include:
+          - os: ubuntu-latest
+            version: '3.14'
+          - os: ubuntu-latest
+            version: '3.x'
+          - os: windows-latest
+            version: '3.x'
+          - os: macos-latest
+            version: '3.x'
     runs-on: ${{ matrix.os }}
     steps:
     - name: Checkout latest commit
