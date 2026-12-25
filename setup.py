@@ -27,6 +27,8 @@ setup(
 		'Natural Language :: Chinese (Simplified)',
 		'Natural Language :: Chinese (Traditional)',
 		'Programming Language :: Python :: 3',
+		'Programming Language :: Python :: 3.12',
+		'Programming Language :: Python :: 3.13',
 		'Programming Language :: Python :: 3.14',
 		'Programming Language :: Python :: 3.15',
 	],
@@ -37,7 +39,7 @@ setup(
 		'ToJyutping': ['trie.txt'],
 	},
 	include_package_data=True,
-	python_requires='>=3.14, <4',
+	python_requires='>=3.12, <4',
 	entry_points={},
 	project_urls={
 		'Bug Reports': 'https://github.com/CanCLID/ToJyutping/issues',
