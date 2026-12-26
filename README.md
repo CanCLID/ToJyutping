@@ -1,8 +1,31 @@
-# ToJyutping
+<p align="center">
+  <a href="https://canclid.org/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CanCLID/ToJyutping/main/assets/canclid-lockup-horizontal-on-dark.svg"/>
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CanCLID/ToJyutping/main/assets/canclid-lockup-horizontal.svg"/>
+      <img src="https://raw.githubusercontent.com/CanCLID/ToJyutping/main/assets/canclid-lockup-horizontal.svg" alt="CanCLID — Cantonese Computational Linguistics Infrastructure Development Workgroup" width="240"/>
+    </picture>
+  </a>
+</p>
 
-![pip](https://github.com/CanCLID/ToJyutping/workflows/Python%20Package/badge.svg)
+<h1 align="center">ToJyutping</h1>
 
-粵語拼音自動標註工具 Cantonese Pronunciation Automatic Labeling Tool
+<p align="center">
+  <a href="https://github.com/CanCLID/ToJyutping/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-BSD--2--Clause-0969da?style=flat&labelColor=12151C" alt="License: BSD-2-Clause" height="24"/></a>
+  <a href="https://pypi.org/project/ToJyutping/"><img src="https://img.shields.io/pypi/v/ToJyutping?style=flat&label=PyPI&labelColor=12151C&color=0969da&logo=pypi&logoColor=white" alt="PyPI" height="24"/></a>
+  <a href="https://pypi.org/project/ToJyutping/"><img src="https://img.shields.io/pypi/pyversions/ToJyutping?style=flat&label=Python&labelColor=12151C&color=0969da&logo=python&logoColor=white" alt="Python Versions" height="24"/></a>
+  <a href="https://github.com/CanCLID/ToJyutping/actions/workflows/python-test.yml"><img src="https://img.shields.io/github/actions/workflow/status/CanCLID/ToJyutping/python-test.yml?style=flat&label=Test&labelColor=12151C&logo=github&logoColor=white" alt="Test Status" height="24"/></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CanCLID/ToJyutping/main/assets/badges/divider-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CanCLID/ToJyutping/main/assets/badges/divider-light.svg"/><img src="https://raw.githubusercontent.com/CanCLID/ToJyutping/main/assets/badges/divider-light.svg" alt="" height="24"/></picture>
+  <a href="https://jyutping.org/en/jyutping/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CanCLID/ToJyutping/main/assets/badges/jyutping-en-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CanCLID/ToJyutping/main/assets/badges/jyutping-en-light.svg"/><img src="https://raw.githubusercontent.com/CanCLID/ToJyutping/main/assets/badges/jyutping-en-light.svg" alt="Jyutping Standard" height="24"/></picture></a>
+  <a href="https://t.me/rime_cantonese"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CanCLID/ToJyutping/main/assets/badges/telegram-en-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CanCLID/ToJyutping/main/assets/badges/telegram-en-light.svg"/><img src="https://raw.githubusercontent.com/CanCLID/ToJyutping/main/assets/badges/telegram-en-light.svg" alt="Telegram Group" height="24"/></picture></a>
+</p>
+
+<p align="center">
+  <strong>粵語拼音自動標註工具 · Cantonese Pronunciation Automatic Labeling Tool</strong><br/>
+  Developed and maintained by the <a href="https://canclid.org/">Cantonese Computational Linguistics Infrastructure Development Workgroup (CanCLID)</a>.
+</p>
+
+---
 
 ## Installation
 
